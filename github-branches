@@ -1,0 +1,4 @@
+$ git branch -vv
+* bug-fix-revert 8f90860 [origin/bug-fix-revert] Revert "Fix typo in README footer"
+  bug-fix-typo   cf5c507 [origin/bug-fix-typo] Fix typo in README footer
+  main           cf5c507 [origin/main: ahead 1] Fix typo in README footer
